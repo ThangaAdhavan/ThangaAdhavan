@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THANGA ADHAVAN</title>
+  <meta
+    name="description"
+    content="THANGA ADHAVAN — Most Wanted 20XX crimson stencil showcase with interactive pixelated canvas animation."
+  />
+  <meta name="theme-color" content="#07070a" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307070a'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='800' font-style='italic' font-size='14' fill='%23c9180f'%3ETA%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage" aria-label="THANGA ADHAVAN showcase">
+    <h1 class="sr-only">THANGA ADHAVAN</h1>
+
+    <div class="emblem-stage" id="emblem-stage">
+      <img
+        src="thanga-adhavan-title.jpg"
+        alt="THANGA ADHAVAN"
+        class="emblem-image"
+        id="emblem-image"
+        width="1341"
+        height="163"
+        fetchpriority="high"
+      />
+    </div>
+
+    <video src="loop.mp4" width="640" height="360" autoplay muted playsinline loop controls aria-label="Thanga Adhavan video"></video>
+    <div class="pixel-wrap">
+      <canvas
+        id="pixel-canvas"
+        class="pixel-canvas"
+        tabindex="0"
+        role="img"
+        aria-label="Interactive pixelated animation panel. Double-click or double-tap to cycle Decode, Turbo, Wave, and Rain modes."
+        title="Double-click to switch mode (Decode / Turbo / Wave / Rain)"
+      ></canvas>
+    </div>
+
+    
+  </main>
+
+  <script src="script.js?v=3"></script>
+  
+</body>
+</html>
+
